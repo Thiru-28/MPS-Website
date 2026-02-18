@@ -1,0 +1,258 @@
+/* ======================================================
+   GLOBAL SETTINGS
+====================================================== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    padding-top: 75px; /* Prevent navbar overlap */
+    transition: background-color 0.3s ease, color 0.3s ease;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Section Spacing */
+section {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+/* ======================================================
+   NAVBAR
+====================================================== */
+
+.nav-link {
+    font-weight: 500;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #0d6efd !important;
+}
+
+.nav-link.active {
+    font-weight: 600;
+    border-bottom: 2px solid #0d6efd;
+}
+
+/* ======================================================
+   HERO SECTION
+====================================================== */
+
+.hero-section {
+    background: linear-gradient(to right, #f8f9fa, #e9f2ff);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero-icon {
+    font-size: 160px;
+    color: #0d6efd;
+    opacity: 0.9;
+    transition: transform 0.4s ease;
+}
+
+.hero-icon:hover {
+    transform: scale(1.05);
+}
+
+/* ======================================================
+   ABOUT SECTION
+====================================================== */
+
+.about-section {
+    background-color: #ffffff;
+}
+
+.about-section h2 {
+    position: relative;
+    display: inline-block;
+}
+
+.about-section h2::after {
+    content: "";
+    width: 60px;
+    height: 3px;
+    background-color: #0d6efd;
+    display: block;
+    margin: 10px auto 0;
+}
+
+/* ======================================================
+   VISION & MISSION
+====================================================== */
+
+.vision-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 10px;
+}
+
+.vision-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* ======================================================
+   EVENTS SECTION
+====================================================== */
+
+.events-section {
+    background-color: #ffffff;
+}
+
+.event-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 10px;
+}
+
+.event-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.event-card img {
+    height: 200px;
+    object-fit: cover;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+/* ======================================================
+   GALLERY SECTION
+====================================================== */
+
+.gallery-section {
+    background-color: #f8f9fa;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.gallery-item img {
+    transition: transform 0.4s ease;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+/* ======================================================
+   CONTACT SECTION
+====================================================== */
+
+.contact-section {
+    background-color: #ffffff;
+}
+
+.contact-section form {
+    transition: box-shadow 0.3s ease;
+}
+
+.contact-section form:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* ======================================================
+   DARK MODE
+====================================================== */
+
+.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+/* Navbar */
+.dark-mode .navbar {
+    background-color: #1f1f1f !important;
+}
+
+.dark-mode .navbar .nav-link,
+.dark-mode .navbar .navbar-brand span {
+    color: #ffffff !important;
+}
+
+.dark-mode .navbar-toggler {
+    filter: invert(1);
+}
+
+/* Hero */
+.dark-mode .hero-section {
+    background: linear-gradient(to right, #121212, #1a1a1a);
+}
+
+.dark-mode .hero-section h1,
+.dark-mode .hero-section p {
+    color: #ffffff;
+}
+
+.dark-mode .hero-icon {
+    color: #66b2ff;
+}
+
+.dark-mode .text-primary {
+    color: #66b2ff !important;
+}
+
+/* Cards */
+.dark-mode .card,
+.dark-mode .vision-card {
+    background-color: #1f1f1f;
+    color: #ffffff;
+}
+
+/* Sections */
+.dark-mode .about-section,
+.dark-mode .events-section,
+.dark-mode .contact-section {
+    background-color: #181818;
+}
+
+.dark-mode .gallery-section {
+    background-color: #1a1a1a;
+}
+
+.dark-mode .form-control::placeholder {
+    color: #bbbbbb !important;
+    opacity: 1;
+}
+
+/* Forms */
+.dark-mode .form-control,
+.dark-mode .form-select {
+    background-color: #2a2a2a;
+    color: #ffffff;
+    border: 1px solid #444;
+}
+
+.dark-mode .form-control:focus,
+.dark-mode .form-select:focus {
+    background-color: #2a2a2a;
+    color: #ffffff;
+}
+
+/* Buttons */
+.dark-mode .btn-outline-primary {
+    color: #66b2ff;
+    border-color: #66b2ff;
+}
+
+.dark-mode .btn-outline-primary:hover {
+    background-color: #66b2ff;
+    color: #121212;
+}
+
+.dark-mode .form-label {
+    color: #ffffff !important;
+}
+
+/* Footer */
+.dark-mode footer {
+    background-color: #1f1f1f !important;
+}
